@@ -1,0 +1,181 @@
+/**
+ * UI Components — Buttons, inputs, cards, badges
+ * Same border radius everywhere. Clean borders. No shadows.
+ */
+
+/* ─── Buttons ─── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-size-body-small);
+  font-weight: 500;
+  border-radius: var(--radius);
+  border: var(--border-width) solid transparent;
+  transition: background-color var(--transition-duration) var(--transition-ease),
+    border-color var(--transition-duration) var(--transition-ease),
+    color var(--transition-duration) var(--transition-ease);
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+}
+
+.btn-primary:hover {
+  background: #6d0000;
+  border-color: #6d0000;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-text-primary);
+  border-color: var(--color-border);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-text-primary);
+  background: rgba(17, 17, 17, 0.03);
+}
+
+.btn-group {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+/* ─── Inputs ─── */
+.input {
+  width: 100%;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-size-body);
+  line-height: 1.5;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  transition: border-color var(--transition-duration) var(--transition-ease);
+}
+
+.input::placeholder {
+  color: #6B6B6B;
+}
+
+.input:focus {
+  border-color: var(--color-border-focus);
+}
+
+.input-label {
+  display: block;
+  font-size: var(--text-size-label);
+  font-weight: 500;
+  margin-bottom: var(--space-1);
+  color: var(--color-text-primary);
+}
+
+/* ─── Cards ─── */
+.card {
+  padding: var(--space-3);
+  background: var(--color-bg);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition-duration) var(--transition-ease);
+}
+
+.card:hover {
+  border-color: #C9C6C0;
+}
+
+/* ─── Badge / Status ─── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-size-label);
+  font-weight: 500;
+  border-radius: var(--radius);
+  border: var(--border-width) solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.badge-not-started {
+  color: #6B6B6B;
+}
+
+.badge-in-progress {
+  color: var(--color-warning);
+  border-color: var(--color-warning);
+}
+
+.badge-shipped {
+  color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+/* ─── Prompt Box (copyable) ─── */
+.prompt-box {
+  padding: var(--space-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-size-body-small);
+  line-height: var(--line-height-body);
+  background: #EDEBE7;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text-primary);
+}
+
+/* ─── Checklist ─── */
+.checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) 0;
+  font-size: var(--text-size-body-small);
+}
+
+.checklist-item::before {
+  content: '□';
+  font-size: var(--text-size-body);
+  color: var(--color-text-primary);
+}
+
+/* ─── Error State ─── */
+.error-message {
+  padding: var(--space-2);
+  font-size: var(--text-size-body-small);
+  color: var(--color-text-primary);
+  background: #F5EDED;
+  border: var(--border-width) solid var(--color-accent);
+  border-radius: var(--radius);
+}
+
+.error-message__title {
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+
+/* ─── Empty State ─── */
+.empty-state {
+  padding: var(--space-4);
+  text-align: center;
+  color: #6B6B6B;
+}
+
+.empty-state__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-size-h3);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-1);
+}
+
+.empty-state__action {
+  margin-top: var(--space-2);
+}
